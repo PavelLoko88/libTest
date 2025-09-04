@@ -133,7 +133,6 @@
   }
 
   .faqContentItem.active .faqContentAnswer {
-    max-height: fit-content;
     padding: 0px 44px 16px 0px;
   }
 

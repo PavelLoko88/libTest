@@ -161,7 +161,6 @@ function updateSlides() {
 function createPagination() {
   paginationContainer.innerHTML = "";
   const totalPages = 5;
-  console.log(totalPages, slidesPerView, items.length);
   const maxDots = Math.min(totalPages, 5);
 
   for (let i = 0; i < maxDots; i++) {
@@ -228,8 +227,10 @@ slidesContainer.addEventListener("touchend", (e) => {
   if (Math.abs(delta) > 50) {
     if (delta > 0) {
       goToSlide(currentIndex - 1);
+      console.log("levo");
     } else {
       goToSlide(currentIndex + 1);
+      console.log("pravo");
     }
   }
 });

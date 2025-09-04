@@ -33,7 +33,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       if (phone.value.length === 18) {
-        console.log(phone.value.length, "Номер заполнен");
         circleSuccessPhone.style.opacity = 1;
         circleErrorPhone.style.opacity = 0;
       } else {
@@ -77,7 +76,6 @@ document.addEventListener("DOMContentLoaded", () => {
         input.style.border = "";
       }
       if (phone.value.length !== 18) {
-        console.log(phone.value.length);
         phone.style.border = "2px solid red";
         phoneHelpText.style.opacity = 1;
         phoneHelpText.style.color = "red";
@@ -96,10 +94,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (!isValid) {
-      console.log("error");
       e.preventDefault();
     } else {
-      console.log("success");
       alert("Отправлено");
       e.preventDefault();
       form.reset();
