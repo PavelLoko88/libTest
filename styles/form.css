@@ -1,0 +1,248 @@
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 80px 0;
+}
+
+.formTitle {
+  font-size: 40px;
+  line-height: 56px;
+  color: var(--black);
+}
+
+.form {
+  margin-top: 44px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.formRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.formInputContainer {
+  position: relative;
+  background-color: var(--extGray);
+  max-height: 64px;
+  border-radius: 4px;
+}
+
+.formInputContainer label {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  font-size: 18px;
+  line-height: 32px;
+  color: var(--darkGray);
+  pointer-events: none;
+  transition: all 0.5s ease-in-out;
+  padding: 16px;
+}
+
+.formInputContainer input {
+  border-radius: 4px;
+  cursor: pointer;
+  border: 0;
+  border: 2px solid transparent;
+  background: transparent;
+  width: 384px;
+  padding: 16px;
+  font-size: 18px;
+  line-height: 32px;
+  color: var(--darkGray);
+  transition: border-color 230ms ease-in-out;
+  line-height: 32px;
+}
+
+.formInputContainer input:focus {
+  outline: none;
+  border-color: var(--midGray);
+  color: var(--black);
+}
+
+.formInputContainer input:focus ~ .formLabel,
+.formInputContainer input:valid ~ .formLabel {
+  top: -10px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.formInputContainer input:focus ~ .formInputContainer,
+.formInputContainer input:valid ~ .formInputContainer {
+  background-color: none;
+}
+
+.formRowItemText {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--gray);
+  margin-top: 5px;
+  opacity: 0;
+  transition: opacity 230ms ease-in-out, color 230ms ease-in-out;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-input {
+  appearance: none;
+  -webkit-appearance: none; /* для поддержки в Safari */
+}
+
+.checkbox-input {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--midGray);
+  border-radius: 4px;
+  background-color: var(--white);
+  cursor: pointer;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  margin: 0;
+}
+
+.checkbox-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  background-image: url(/image/check.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+}
+
+.checkbox-label {
+  padding-left: 16px;
+}
+
+.checkbox-label {
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--black);
+}
+
+.checkbox-item {
+  width: 384px;
+}
+
+.checkbox-item:hover .checkbox-input {
+  border-color: var(--primary);
+}
+
+.formButton {
+  cursor: pointer;
+  width: 384px;
+  font-family: "Graphik Semibold";
+  font-size: 20px;
+  line-height: 24px;
+  color: var(--white);
+  padding: 20px 0px;
+  border: none;
+  outline: none;
+  background-color: var(--primary);
+  border-radius: 4px;
+  transition: background-color 230ms ease-in-out;
+}
+
+.formButton:hover {
+  background-color: var(--primaryHover);
+}
+
+.error {
+  border-color: red;
+}
+
+.circle {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  right: 16px;
+  top: 22px;
+}
+
+.circleItem {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.circleSuccess {
+  opacity: 0;
+}
+
+.circleError {
+  opacity: 0;
+}
+
+@media (max-width: 1280px) {
+  .formBlock {
+    margin: 56px 0;
+  }
+
+  .form {
+    margin-top: 32px;
+  }
+  .formRow {
+    gap: 24px;
+  }
+
+  .formInputContainer input {
+    width: 352px;
+  }
+
+  .checkbox-item {
+    width: 352px;
+  }
+
+  .formButton {
+    width: 352px;
+  }
+}
+
+@media (max-width: 768px) {
+  .formTitle {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .form {
+    margin-top: 30px;
+    width: 100%;
+  }
+
+  .formRow {
+    width: 100%;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .formRow:nth-child(1) {
+    gap: 5px;
+  }
+
+  .formRowItem {
+    width: 100%;
+  }
+
+  .formInputContainer input {
+    width: 100%;
+  }
+
+  .checkbox-item {
+    width: 100%;
+  }
+
+  .formButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 375px) {
+}

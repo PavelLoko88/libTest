@@ -1,0 +1,131 @@
+.preview {
+  height: 100vh;
+  min-height: 500px;
+  width: 100%;
+  margin-top: -80px;
+  overflow: hidden;
+  z-index: 3;
+  position: relative;
+}
+
+.previewBackgroundImage {
+  position: absolute;
+  height: 100vh;
+  min-height: 500px;
+  width: 100%;
+  object-fit: cover;
+  object-position: 50% 10%;
+  z-index: 1;
+}
+
+.previewBackgroundShadow {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: var(--primary);
+  opacity: 0.8;
+  z-index: 2;
+}
+
+.previewContent {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.previewContentBlock {
+  width: 748px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.previewContentTitle {
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 52px;
+  line-height: 64px;
+}
+
+.previewContentText {
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 92px;
+  font-family: "Graphik Regular";
+  font-size: 18px;
+  line-height: 32px;
+}
+
+.previewContentBtn {
+  cursor: pointer;
+  color: var(--black);
+  font-family: "Graphik Semibold";
+  font-size: 20px;
+  line-height: 24px;
+  padding: 0px 40px;
+  border: 0;
+  outline: none;
+  border-radius: 4px;
+  background-color: var(--lightGray);
+  height: 64px;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  transition: background-color 230ms ease-in-out, border-color 230ms ease-in-out;
+}
+
+.previewContentBtn:hover {
+  background-color: var(--white);
+  border-color: var(--midGray);
+}
+
+@media (max-width: 1280px) {
+  .previewContentBlock {
+    width: 476px;
+  }
+
+  .previewContentTitle {
+    margin-bottom: 17px;
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .previewContentText {
+    margin-bottom: 40px;
+    font-size: 16px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .previewContentBlock {
+    width: 288px;
+  }
+
+  .previewContentTitle {
+    margin-bottom: 10px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .previewContentText {
+    margin-bottom: 26px;
+    font-size: 16px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 375px) {
+  .previewContentBlock {
+    width: 100%;
+  }
+
+  .previewContent {
+    padding: 16px;
+  }
+}

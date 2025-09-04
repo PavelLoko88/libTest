@@ -1,0 +1,150 @@
+.faq {
+  margin-top: 80px;
+  margin-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faqTitle {
+  font-size: 40px;
+  line-height: 56px;
+  color: var(--black);
+}
+
+.faqContent {
+  width: 1008px;
+  margin-top: 40px;
+}
+
+.faqContentItem {
+  display: flex;
+  border-top: 1px solid var(--lightGray);
+  flex-direction: column;
+}
+
+.faqContentQuestion {
+  padding: 24px 0px;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.faqContentQuestionText {
+  cursor: pointer;
+  font-family: "Graphik Semibold";
+  font-size: 18px;
+  line-height: 32px;
+  color: var(--black);
+  transition: color 230ms ease-in-out;
+}
+
+.faqContentQuestionBlockImage {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 230ms ease-in-out;
+}
+
+.faqContentQuestionImage {
+  width: 24px;
+  height: 24px;
+}
+
+.faqContentQuestionImageBlue {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 300ms ease-in-out;
+}
+
+.faqContentQuestion:hover .faqContentQuestionText {
+  color: var(--primary);
+}
+
+.faqContentQuestion:hover .faqContentQuestionImageBlue {
+  opacity: 1;
+}
+
+.faqContentAnswer {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.5s ease-in-out, padding 0.5s ease-in-out;
+  padding: 0;
+  padding-right: 72px;
+}
+
+.faqContentAnswerText {
+  font-size: 18px;
+  line-height: 32px;
+  color: var(--darkGray);
+}
+
+.faqContentItem.active .faqContentAnswer {
+  max-height: 500px;
+  padding: 0px 72px 24px 0px;
+}
+
+.faqContentItem.active .faqContentQuestionBlockImage {
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 1280px) {
+  .faq {
+    margin-top: 56px;
+    margin-bottom: 56px;
+  }
+
+  .faqContent {
+    width: 100%;
+  }
+
+  .faqContentQuestion {
+    gap: 27px;
+  }
+
+  .faqContentAnswer {
+    padding-right: 52px;
+  }
+
+  .faqContentItem.active .faqContentAnswer {
+    padding: 0px 52px 24px 0px;
+  }
+}
+
+@media (max-width: 768px) {
+  .faqTitle {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .faqContentItem:nth-child(1) {
+    border-top: none;
+  }
+
+  .faqContentQuestion {
+    gap: 20px;
+    padding: 16px 0px;
+  }
+
+  .faqContentAnswer {
+    padding-right: 44px;
+  }
+
+  .faqContentItem.active .faqContentAnswer {
+    max-height: fit-content;
+    padding: 0px 44px 16px 0px;
+  }
+
+  .faqContentAnswerText {
+    font-size: 16px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 375px) {
+  .faqContent {
+    margin-top: 24px;
+  }
+}

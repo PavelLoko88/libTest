@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/preview.css">
+  <link rel="stylesheet" href="styles/works.css">
+  <link rel="stylesheet" href="styles/third.css">
+  <link rel="stylesheet" href="styles/reviews.css">
+  <link rel="stylesheet" href="styles/faq.css">
+  <link rel="stylesheet" href="styles/microcredit.css">
+  <link rel="stylesheet" href="styles/form.css">
+  <title>Internetlab</title>
+</head>
+
+<body>
+  <header class="header container">
+    <a class="headerLogoLink" href="#">
+      <img class="headerLogoImage" src="image/logo.svg" alt="logo" />
+      <img class="headerLogoImageBurger" src="image/logoMenu.svg" alt="logo" />
+    </a>
+    <div class="headerNavList">
+      <a class="headerNavItem " href="#worksBlock">Как это работает</a>
+      <a class="headerNavItem " href="#thirdBlock">3-й блок</a>
+      <a class="headerNavItem" href="#faqBlock">Вопросы и ответы</a>
+      <a class="headerNavItem " href="#formBlock">Форма</a>
+      <div class="burger" id="burgerBtn">
+        <img src="image/menu.svg" class="burgerIcon" alt="burger-icon" />
+        <img src="image/close.svg" class="burgerCloseIcon" alt="close-icon" />
+      </div>
+    </div>
+    <div class="burgerMenu">
+      <div class="burgerMenuList container">
+        <a class="burgerMenuItem" href="#worksBlock">
+          <p class="burgerMenuItemText">Как это работает</p>
+          <img class="burgerMenuItemicon" src="image/arrow.svg" alt="arrow-icon" />
+        </a>
+        <a class="burgerMenuItem" href="#thirdBlock">
+          <p class="burgerMenuItemText">3-й блок</p>
+          <img class="burgerMenuItemicon" src="image/arrow.svg" alt="arrow-icon" />
+        </a>
+        <a class="burgerMenuItem" href="#faqBlock">
+          <p class="burgerMenuItemText">Вопросы и ответы</p>
+          <img class="burgerMenuItemicon" src="image/arrow.svg" alt="arrow-icon" />
+        </a>
+        <a class="burgerMenuItem" href="#formBlock">
+          <p class="burgerMenuItemText">Форма</p>
+          <img class="burgerMenuItemicon" src="image/arrow.svg" alt="arrow-icon" />
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="preview">
+    <div class="previewBackground">
+      <div class="previewBackgroundShadow"></div>
+      <img class="previewBackgroundImage" src="image/prewiev.jpg" alt="preview-image" />
+    </div>
+    <div class="previewContent">
+      <div class="previewContentBlock">
+        <h1 class="previewContentTitle">Говорят, никогда не поздно сменить профессию</h1>
+        <p class="previewContentText">Сделай круто тестовое задание и у тебя получится</p>
+        <button class="previewContentBtn">Проще простого!</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="works container" id="worksBlock">
+    <h2 class="worksTitle">Как это работает</h2>
+    <div class="worksInfo">
+      <div class="worksInfoLeft">
+        <div class="worksInfoItem">
+          <img class="worksInfoItemImage" src="image/waiting.svg" alt="works-icon" />
+          <div class="worksInfoItemContent">
+            <h6 class="worksInfoItemTitle">Прочитай задание внимательно</h6>
+            <p class="worksInfoItemText">Думаю у тебя не займет это больше двух-трех минут</p>
+          </div>
+        </div>
+        <div class="worksInfoItem">
+          <img class="worksInfoItemImage" src="image/truck.svg" alt="works-icon" />
+          <div class="worksInfoItemContent">
+            <h6 class="worksInfoItemTitle">Изучи весь макет заранее</h6>
+            <p class="worksInfoItemText">Подумай как это будет работать на разных разрешениях и при скролле</p>
+          </div>
+        </div>
+      </div>
+      <div class="worksInfoRight">
+        <div class="worksInfoItem">
+          <img class="worksInfoItemImage" src="image/secure.svg" alt="works-icon" />
+          <div class="worksInfoItemContent">
+            <h6 class="worksInfoItemTitle">Сделай хорошо</h6>
+            <p class="worksInfoItemText">Чтобы мы могли тебе доверить подобные задачи в будущем</p>
+          </div>
+        </div>
+        <div class="worksInfoItem">
+          <img class="worksInfoItemImage" src="image/money.svg" alt="works-icon" />
+          <div class="worksInfoItemContent">
+            <h6 class="worksInfoItemTitle">Получи предложение</h6>
+            <p class="worksInfoItemText">Ну тут все просто, не я придумал правила, но думаю так и будет)))</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="third container" id="thirdBlock">
+    <div class="thirdContent">
+      <h3 class="thirdContentTitle">Круто, ты дошел до третьего блока</h3>
+      <div class="thirdContentBlockText">
+        <p class="thirdContentText">63% опрошенных пользовались кредитами из-за того, что не могли покрыть
+          непредвиденные расходы свыше 15 000 ₽.</p>
+        <p class="thirdContentText"> Доступ к заработанным деньгам помогает отказаться от кредитов и экономить
+          деньги на процентах и штрафах.</p>
+      </div>
+    </div>
+    <div class="thirdBlockImage">
+      <img class="thirdImage" src="image/men.jpg" alt="men-image" />
+    </div>
+  </div>
+
+  <div class="reviews">
+    <div class="reviewsBlock container">
+      <h2 class="reviewsTitle">Отзывы</h2>
+      <div class="sliderBlock container">
+        <div class="slider" id="slider">
+          <div class="slides" id="slides">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+          </div>
+          <div class="pagination" id="pagination"></div>
+        </div>
+        <button class="prev" id="prevBtn">
+          <img class="prevIcon sliderArrow" src="image/sliderArrow.svg" alt="arrow-slider-icon" />
+          <img class="prevIcon sliderArrowHover" src="image/sliderArrowHover.svg" alt="arrow-slider-icon" />
+        </button>
+        <button class="next" id="nextBtn">
+          <img class="nextIcon sliderArrow" src="image/sliderArrow.svg" alt="arrow-slider-icon" />
+          <img class="nextIcon sliderArrowHover" src="image/sliderArrowHover.svg" alt="arrow-slider-icon" />
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="faq container" id="faqBlock">
+    <h2 class="faqTitle">Вопросы и ответы</h2>
+    <div class="faqContent" id="faqContent"></div>
+  </div>
+
+  <div class="microcredit">
+    <div class="microcreditContent container">
+      <div class="microcreditContentRow">
+        <div class="microcreditContentItem">
+          <p class="microcreditContentItemTitle">Опрошенных пользовались микрокредитами</p>
+          <p class="microcreditContentItemText">Не могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным
+            деньгам помогает отказаться от кредитов и экономить деньги на процентах и штрафах Не могли покрыть внезапные
+            траты свыше 7000 ₽. Доступ к заработанным деньгам помогает отказаться от кредитов и экономить деньги на
+            процентах и штрафах</p>
+        </div>
+        <div class="microcreditContentItem">
+          <p class="microcreditContentItemTitle">Опрошенных пользовались микрокредитами</p>
+          <p class="microcreditContentItemText">Не могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным
+            деньгам помогает отказаться от кредитов и экономить деньги на процентах и штрафах Не могли покрыть внезапные
+            траты свыше 7000 ₽. Доступ к заработанным деньгам помогает отказаться от кредитов и экономить деньги на
+            процентах и штрафахНе могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным деньгам помогает
+            отказаться от кредитов и экономить деньги на процентах и штрафах</p>
+        </div>
+      </div>
+      <div class="microcreditContentRow">
+        <div class="microcreditContentItem">
+          <p class="microcreditContentItemTitle">Опрошенных пользовались микрокредитами</p>
+          <p class="microcreditContentItemText">Не могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным
+            деньгам помогает отказаться от кредитов и экономить деньги на процентах и штрафах Не могли покрыть внезапные
+            траты свыше 7000 ₽. Доступ к заработанным деньгам помогает отказаться от кредитов и экономить деньги на
+            процентах и штрафахНе могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным деньгам помогает
+            отказаться от кредитов и экономить деньги на процентах и штрафах</p>
+        </div>
+        <div class="microcreditContentItem">
+          <p class="microcreditContentItemTitle">Опрошенных пользовались микрокредитами</p>
+          <p class="microcreditContentItemText">Не могли покрыть внезапные траты свыше 7000 ₽. Доступ к заработанным
+            деньгам помогает отказаться от кредитов и экономить деньги на процентах и штрафах Не могли покрыть внезапные
+            траты свыше 7000 ₽. Доступ к заработанным деньгам помогает отказаться от кредитов и экономить деньги на
+            процентах и штрафах</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="formBlock container" id="formBlock">
+    <h2 class="formTitle">Отправь форму</h2>
+    <form class="form" name="form" id="form" method="post">
+      <div class="formRow">
+        <div class="formRowItem">
+          <div class="formInputContainer">
+            <input type="text" name="name" maxlength="22" id="name"
+              oninput="this.value = this.value.replace(/[^a-zA-ZА-Яа-яЁё]/g,'')" />
+            <label for="name">Имя</label>
+            <div class="circle">
+              <img class="circleItem circleSuccess" id="circleSuccessName" src="image/checkCircle.svg"
+                alt="circle-input-icon" />
+              <img class="circleItem circleError" id="circleErrorName" src="image/cancel.svg" alt="circle-input-icon" />
+            </div>
+          </div>
+          <p class="formRowItemText" id="helpTextName">Заполните поле</p>
+        </div>
+        <div class="formRowItem">
+          <div class="formInputContainer">
+            <input type="tel" name="phone" oninput="applyPhoneMask(this)" id="phone" />
+            <label for="phone">Телефон</label>
+            <div class="circle">
+              <img class="circleItem circleSuccess" id="circleSuccessPhone" src="image/checkCircle.svg"
+                alt="circle-input-icon" />
+              <img class="circleItem circleError" id="circleErrorPhone" src="image/cancel.svg"
+                alt="circle-input-icon" />
+            </div>
+          </div>
+          <p class="formRowItemText" id="helpTextPhone">Заполните поле</p>
+        </div>
+      </div>
+      <div class="formRow">
+        <div class="checkbox-item">
+          <input type="checkbox" class="checkbox-input" id="checkbox" name="checkbox" value="agree">
+          <label for="checkbox" class="checkbox-label">Согласен, отказываюсь</label>
+        </div>
+        <button class="formButton" for="form" type="submit">Отправить</button>
+      </div>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <p class="footerText">© 2021 Лаборатория интернет</p>
+  </footer>
+
+  <script src="scripts/burger.js"></script>
+  <script src="scripts/slider.js"></script>
+  <script src="scripts/faq.js"></script>
+  <script src="scripts/forms.js"></script>
+
+</body>
+
+</html>

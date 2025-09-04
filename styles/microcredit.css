@@ -1,0 +1,71 @@
+.microcredit {
+  background-color: var(--extGray);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.microcreditContent {
+  margin: 68px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 37px;
+}
+
+.microcreditContentRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.microcreditContentItem {
+  flex: 1;
+}
+
+.microcreditContentItemTitle {
+  font-family: "Graphik Semibold";
+  font-size: 18px;
+  line-height: 32px;
+  color: var(--black);
+}
+
+.microcreditContentItemText {
+  margin-top: 17px;
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--black);
+}
+
+@media (max-width: 1280px) {
+  .microcreditContent {
+    margin: 20px 0px;
+    margin-bottom: 32px;
+    gap: 20px;
+  }
+
+  .microcreditContentRow {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .microcreditContentItemText {
+    margin-top: 46px;
+  }
+}
+
+@media (max-width: 768px) {
+  .microcreditContent {
+    margin-bottom: 21px;
+  }
+
+  .microcreditContentItemText {
+    margin-top: 14px;
+  }
+}
+
+@media (max-width: 375px) {
+  .microcreditContent {
+    margin: 16px 0px;
+    margin-bottom: 19px;
+  }
+}

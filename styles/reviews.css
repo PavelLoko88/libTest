@@ -1,0 +1,241 @@
+.reviews {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--extGray);
+}
+
+.reviewsBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 57px;
+  padding-bottom: 45px;
+}
+
+.reviewsTitle {
+  font-size: 40px;
+  line-height: 56px;
+  color: var(--black);
+}
+
+.reviewsSlider {
+  margin-top: 32px;
+}
+
+.sliderBlock {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+  width: 1087px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: var(--white);
+  padding: 22px;
+  min-height: 316px;
+  width: 341px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cardTop {
+  display: flex;
+  gap: 16px;
+}
+
+.cardImage {
+  width: 44px;
+  height: 44px;
+}
+
+.cardDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cardName {
+  font-family: "Graphik Semibold";
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--black);
+}
+
+.cardCity {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--darkGray);
+}
+
+.cardText {
+  font-size: 14px;
+  color: var(--black);
+  line-height: 24px;
+}
+
+.prev,
+.next {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+}
+
+.prev {
+  left: 0px;
+}
+
+.prevIcon {
+  z-index: 2;
+  position: absolute;
+  transition: opacity 230ms ease-in-out;
+}
+
+.sliderArrowHover {
+  z-index: 3;
+  opacity: 0;
+}
+
+.nextIcon {
+  z-index: 2;
+  position: absolute;
+  transform: rotate(180deg);
+  transition: opacity 230ms ease-in-out;
+}
+
+.next {
+  right: 0px;
+}
+
+.prev:hover .sliderArrow {
+  opacity: 0;
+}
+
+.prev:hover .sliderArrowHover {
+  opacity: 1;
+}
+
+.next:hover .sliderArrow {
+  opacity: 0;
+}
+
+.next:hover .sliderArrowHover {
+  opacity: 1;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin-top: 50px;
+}
+
+.pagination span {
+  width: 8px;
+  height: 8px;
+  background-color: var(--midGray);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 230ms ease-in-out;
+}
+
+.pagination span.active {
+  background-color: var(--primary);
+}
+
+.pagination span:hover {
+  background-color: var(--primaryHover);
+}
+
+@media (max-width: 1280px) {
+  .prev,
+  .next {
+    display: none;
+  }
+
+  .reviewsBlock {
+    padding-top: 33px;
+  }
+
+  .slider {
+    width: 100%;
+  }
+
+  .slide {
+    gap: 24px;
+    flex-wrap: nowrap;
+  }
+  .card {
+    width: 100%;
+    min-width: 351px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reviewsBlock {
+    padding-top: 27px;
+    padding-bottom: 37px;
+  }
+
+  .reviewsTitle {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .sliderBlock {
+    margin-top: 26px;
+  }
+
+  .slide {
+    gap: 24px;
+  }
+
+  .card {
+    min-height: 281px;
+    min-width: 0;
+  }
+}
+@media (max-width: 375px) {
+  .reviewsBlock {
+    padding-bottom: 33px;
+  }
+}
