@@ -16,12 +16,14 @@ document.addEventListener("DOMContentLoaded", () => {
       headerLogo.style.opacity = 0;
       burgerLogo.style.opacity = 1;
       menuBurger.style.transform = `translateX(0)`;
+      document.querySelector("body").style.position = 'fixed';
     } else {
       openBurger.style.opacity = 1;
       closeBurger.style.opacity = 0;
       headerLogo.style.opacity = 1;
       burgerLogo.style.opacity = 0;
       menuBurger.style.transform = `translateX(100%)`;
+      document.querySelector("body").style.position = 'relative';
     }
   }
 
